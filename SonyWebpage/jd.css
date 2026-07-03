@@ -1,0 +1,81 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+.navbar {
+    
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    letter-spacing: 2px;
+}
+
+.nav-link {
+    color: white !important;
+    margin: 0 8px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #0d6efd !important;
+}
+
+.navbar .form-control {
+    border-radius: 20px;
+}
+
+.navbar .btn {
+    border-radius: 20px;
+}
+
+.card-box {
+    height: 510px;
+
+
+}
+
+.carousel-inner{
+    height: 400px;
+}
+
+.whatsapp-float{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 999;
+}
+
+@media screen and (width <=600px) {
+    .card-box {
+      
+        height: auto;
+        width: 80%;
+        flex-direction: column;
+        margin: auto;
+    }
+}
+
+
+@media screen and (width <=430px) {
+    .card-box {
+      
+        height: auto;
+        width: 360px;
+        flex-direction: column;
+      
+    }
+
+    .card-box .card {
+        width: 360px;
+
+    }
+
+    .card-box .card img {
+        width: 302px;
+        margin: auto;
+    }
+}

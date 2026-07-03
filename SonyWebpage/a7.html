@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Buy Sony Alpha 7 IV</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .whatsapp-float{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 999;
+}
+  </style>
+</head>
+
+<body class="bg-light" style=" width: 400px; justify-self:center;">
+
+  <div class="container mt-5">
+
+    <div class="card p-4 shadow">
+
+      <h2>Sony Alpha 7 IV</h2>
+      <hr>
+
+      <img src="https://www.sony.co.in/image/b09f1a0a999755686c2cdf80ee4a77cb?fmt=png-alpha&wid=1578&hei=1050&bgcolor=F6F9FF"
+           class="img-fluid mb-3" style="max-width:500px;">
+
+      <p><b>Price:</b> Rs.2,70,990</p>
+
+      <p>
+        Full-frame mirrorless camera with 28–70mm zoom lens kit, perfect for photography and video.
+      </p>
+
+        <div class="container mt-5 p-4 bg-light rounded">
+    <h2 class="text-center mb-4">Place Your Order</h2>
+
+    <input type="text" id="name" class="form-control mb-3" placeholder="Enter Name">
+
+    <input type="tel" id="phone" class="form-control mb-3" placeholder="Enter Phone Number">
+
+    <input type="email" id="email" class="form-control mb-3" placeholder="Enter Email">
+
+    <input type="text" id="address" class="form-control mb-3" placeholder="Enter Address">
+
+    <input type="date" id="date" class="form-control mb-3">
+
+    <textarea id="order" class="form-control mb-3" rows="4"
+        placeholder="Enter Product Name"></textarea>
+
+    <button type="button" class="btn btn-success"
+        onclick="gotowhatsapp()">
+        Place Order on WhatsApp
+    </button>
+</div>
+
+      
+      
+    </div>
+
+  </div>
+
+  <script>
+function gotowhatsapp() {
+
+    var name = document.getElementById("name").value;
+    var phone = document.getElementById("phone").value;
+    var email = document.getElementById("email").value;
+    var address = document.getElementById("address").value;
+    var date = document.getElementById("date").value;
+    var order = document.getElementById("order").value;
+
+    var url = "https://wa.me/919325255214?text="
+        + "Name: " + name + "%0a"
+        + "Phone: " + phone + "%0a"
+        + "Email: " + email + "%0a"
+        + "Address: " + address + "%0a"
+        + "Date: " + date + "%0a"
+        + "Order: " + order;
+
+    window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
